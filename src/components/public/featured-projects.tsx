@@ -56,6 +56,7 @@ export function FeaturedProjects({
                   categories={categories}
                   locale={locale}
                   labels={dict.project}
+                  priority={index === 0}
                 />
               </FadeIn>
             </li>

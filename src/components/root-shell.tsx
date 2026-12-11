@@ -31,6 +31,9 @@ export function RootShell({ lang, children }: RootShellProps) {
   return (
     <html
       lang={lang}
+      // Tells Next.js the page uses `scroll-behavior: smooth` (see globals.css),
+      // so it can turn it off briefly during route transitions.
+      data-scroll-behavior="smooth"
       // The theme script may remove `dark` before React hydrates.
       suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${notoSansThai.variable} dark h-full`}
